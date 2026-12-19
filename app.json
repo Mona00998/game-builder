@@ -1,9 +1,9 @@
 {
-  "appName": "Color Sort Mania",
-  "packageId": "com.yourname.colorsort",
+  "appName": "DIGITAL NEST",
+  "packageId": "com.mohcin.colorsort",
   "versionCode": 1,
   "versionName": "1.0.0",
   "backgroundColor": "#0E1330",
-  "privacyUrl": "",
-  "configUrl": ""
+  "privacyUrl": "https://mona00998.github.io/privacy.html",
+  "configUrl": "https://mona00998.github.io/config.json"
 }
